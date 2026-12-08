@@ -1,0 +1,5 @@
+352
+SimpleGoal|read a book|read|100|True
+EternalGoal|pray|praying|200
+ChecklistGoal|wash|washing|50|2|500|1
+EternalGoal|singing|sing|2
